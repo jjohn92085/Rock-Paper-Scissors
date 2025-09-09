@@ -46,11 +46,11 @@ function playRound(humanChoice, computerChoice) {
 
 function playGame() {
   
-  //reset scores
+  // scores reset to zero
   humanScore = 0;
   computerScore = 0;
   
-  //five rounds
+  // the game is run for five rounds
   const fiveRounds =   
   function callPlayFiveRounds() {
     for (let i = 0; i < 5; i++) {
